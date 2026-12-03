@@ -1,0 +1,11 @@
+# Kit files — never committed (downloaded bundle + unpacked kit, ~65 MB)
+kit.tar.gz
+u-pucuys-one-line-office-joke-laugh-off-6a6d93c1-kit/
+# Local research dumps (API payloads, not part of the entry)
+comp.json
+req.json
+lb.json
+sprint-lb.json
+sprint-comp.json
+__pycache__/
+output/
